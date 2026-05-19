@@ -1,2 +1,3 @@
 Write your email
 Create your password
+Write your age
